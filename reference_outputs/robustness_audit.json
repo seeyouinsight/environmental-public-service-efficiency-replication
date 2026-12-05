@@ -1,0 +1,36 @@
+{
+  "base_observations": 4998,
+  "base_cities": 238,
+  "base_years": [
+    2000,
+    2020
+  ],
+  "complete_case_observations": 1848,
+  "complete_case_cities": 231,
+  "complete_case_years": [
+    2012,
+    2019
+  ],
+  "complete_case_definition": "All five covariates observed without interpolation in every year 2012-2019. This is the longest contiguous eight-year window retaining more than 200 balanced cities; 2020 is excluded because population density was imputed for all sample cities.",
+  "base_weights": {
+    "n": 238,
+    "queen_undirected_edges": 503,
+    "queen_isolates_repaired": 15,
+    "knn_symmetrized_edges": 576
+  },
+  "complete_case_weights": {
+    "n": 231,
+    "queen_undirected_edges": 475,
+    "queen_isolates_repaired": 14,
+    "knn_symmetrized_edges": 559
+  },
+  "all_city_weights": {
+    "n": 293,
+    "queen_undirected_edges": 684,
+    "queen_isolates_repaired": 14,
+    "knn_symmetrized_edges": 706
+  },
+  "markov_robustness_cities": 293,
+  "markov_excluded_unmatched_legacy_city_count": 1,
+  "method_note": "Two-way fixed-effects SDM estimated by concentrated maximum likelihood. Total effect=(beta+theta)/(1-rho) for row-standardized W. Standard errors use the inverse numerical Hessian of the joint concentrated likelihood for rho, beta, and theta; impact standard errors use the full delta method."
+}
